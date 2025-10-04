@@ -42,6 +42,8 @@ def subtrair(a,b):
 def multiplicar(a,b):
     return a*b
 
+def dividir(a,b):
+    return a/b
 
 
 menu()
@@ -56,3 +58,6 @@ elif operacao == 2:
     subtrair(valor_1,valor_2)
 elif operacao == 3:
     multiplicar(valor_1,valor_2)
+elif operacao == 4:
+    dividir(valor_1,valor_2)
+
