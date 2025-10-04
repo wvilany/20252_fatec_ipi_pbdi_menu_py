@@ -35,7 +35,11 @@ def menu():
 
 def somar (a,b):
     return a + b
-    
+
+def subtrair(a,b):
+    return a-b
+
+
 menu()
 
 operacao = input('Insira a opção desejada?')
@@ -44,3 +48,5 @@ valor_2 = input('Insira o segundo valor da operação')
 
 if operacao == 1:
     somar(valor_1,valor_2)
+elif operacao == 2:
+    subtrair(valor_1,valor_2)
