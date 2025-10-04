@@ -23,3 +23,14 @@ utilizando uma tag.
 
 1.5 Faça “push” de todos os commits e da tag.
 '''
+
+def menu():
+    print("""
+    1. Somar
+    2. Subtrair
+    3. Multiplicar
+    4 . Dividir
+    0. Sair
+    """)
+
+menu()
