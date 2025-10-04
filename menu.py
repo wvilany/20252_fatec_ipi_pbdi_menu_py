@@ -24,15 +24,6 @@ utilizando uma tag.
 1.5 Faça “push” de todos os commits e da tag.
 '''
 
-def menu():
-    print("""
-    1. Somar
-    2. Subtrair
-    3. Multiplicar
-    4 . Dividir
-    0. Sair
-    """)
-
 def somar (a,b):
     return a + b
 
@@ -46,18 +37,30 @@ def dividir(a,b):
     return a/b
 
 
+def menu():
+    print("""
+    1. Somar
+    2. Subtrair
+    3. Multiplicar
+    4 . Dividir
+    0. Sair
+    """)
+
+
+    operacao = int(input('Insira a opção desejada?'))
+    valor_1 = int(input('Insira o primeiro valor inteiro da operação'))
+    valor_2 = int(input('Insira o segundo valor inteiro da operação'))
+    resultado = 0
+
+    if operacao == 1:
+        resultado = somar(valor_1,valor_2)
+    elif operacao == 2:
+        resultado = subtrair(valor_1,valor_2)
+    elif operacao == 3:
+        resultado = multiplicar(valor_1,valor_2)
+    elif operacao == 4:
+        resultado = dividir(valor_1,valor_2)
+
+    print(resultado)
+
 menu()
-
-operacao = input('Insira a opção desejada?')
-valor_1 = input('Insira o primeiro valor da operação')
-valor_2 = input('Insira o segundo valor da operação')
-
-if operacao == 1:
-    somar(valor_1,valor_2)
-elif operacao == 2:
-    subtrair(valor_1,valor_2)
-elif operacao == 3:
-    multiplicar(valor_1,valor_2)
-elif operacao == 4:
-    dividir(valor_1,valor_2)
-
