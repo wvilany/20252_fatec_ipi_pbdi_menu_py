@@ -33,4 +33,14 @@ def menu():
     0. Sair
     """)
 
+def somar (a,b):
+    return a + b
+    
 menu()
+
+operacao = input('Insira a opção desejada?')
+valor_1 = input('Insira o primeiro valor da operação')
+valor_2 = input('Insira o segundo valor da operação')
+
+if operacao == 1:
+    somar(valor_1,valor_2)
