@@ -39,6 +39,10 @@ def somar (a,b):
 def subtrair(a,b):
     return a-b
 
+def multiplicar(a,b):
+    return a*b
+
+
 
 menu()
 
@@ -50,3 +54,5 @@ if operacao == 1:
     somar(valor_1,valor_2)
 elif operacao == 2:
     subtrair(valor_1,valor_2)
+elif operacao == 3:
+    multiplicar(valor_1,valor_2)
